@@ -26,8 +26,39 @@
             </div>
         </section>
         <!-- セクション2: 機能 (3 カード) -->
-        <section>
-            <!-- メモ: カードはgridを使って、通常cols-1, md以上でcols-3にする -->
+        <section class="bg-gray-800 p-4 flex flex-col items-center">
+            <!-- セクションタイトル -->
+            <h3 class="text-lg md:text-2xl text-white my-2">主な機能</h3>
+            <!-- カード -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 my-8">
+                <!-- 簡単追加 -->
+                <div class="bg-gray-900 p-4 rounded-lg flex flex-col gap-2 shadow-md border border-gray-700">
+                    <!-- 青アイコン -->
+                    <div class="bg-blue-500 rounded w-8 h-8"></div>
+                    <!-- 見出し -->
+                    <h4 class="text-white">簡単追加</h4>
+                    <!-- 説明 -->
+                    <p class="text-gray-400">ワンクリックでタスクを作成でき、面倒な入力は要りません。</p>
+                </div>
+                <!-- チーム共有 -->
+                <div class="bg-gray-900 p-4 rounded-lg flex flex-col gap-2 shadow-md border border-gray-700">
+                    <!-- 緑アイコン -->
+                    <div class="bg-green-500 rounded w-8 h-8"></div>
+                    <!-- 見出し -->
+                    <h4 class="text-white">チーム共有</h4>
+                    <!-- 説明 -->
+                    <p class="text-gray-400">メンバー間で進捗をリアルタイムに見える化します。</p>
+                </div>
+                <!-- 通知連携 -->
+                <div class="bg-gray-900 p-4 rounded-lg flex flex-col gap-2 shadow-md border border-gray-700">
+                    <!--  琥珀色アイコン -->
+                    <div class="bg-amber-500 rounded w-8 h-8"></div>
+                    <!-- 見出し -->
+                    <h4 class="text-white">通知連携</h4>
+                    <!-- 説明 -->
+                    <p class="text-gray-400">Slack やメールに重要なタスクを自動で通知します。</p>
+                </div>
+            </div>
         </section>
     </main>
     <footer>
