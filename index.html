@@ -7,8 +7,25 @@
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
 <body class="bg-gray-50 text-gray-800">
-    <header>
-        <!-- Write Later -->
+    <header class="bg-gray-800">
+        <div class="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between">
+            <!-- ロゴ -->
+            <a href="#" class="text-2xl font-bold text-blue-400">Tabita</a>
+
+            <!-- メニューとCTA: スマホでは非表示、md以上で横並び -->
+            <div class="hidden md:flex items-center gap-8">
+                <nav aria-label="メインメニュー">
+                    <ul class="flex gap-6 text-gray-300">
+                        <li><a href="#f" class="hover:text-white">機能</a></li>
+                        <li><a href="#" class="hover:text-white">料金</a></li>
+                        <li><a href="#" class="hover:text-white">FAQ</a></li>
+                    </ul>
+                </nav>
+                <button type="button" class="bg-blue-500 hover:bg-blue-600 text-white p-2 rounded-md cursor-pointer transition hover:shadow-lg hover:shadow-blue-500/50">
+                    無料で始める
+                </button>
+            </div>
+        </div>
     </header>
     <main>
         <!-- セクション1: ヒーロー -->
